@@ -1,5 +1,7 @@
 # Power of Magnitude
 
+For any model, squared amplitudes and Wilson coefficients can be calculated at the tree level or the one-loop level.
+
 ```tip
 {{ site.github.latest_release.body }}
 ```
