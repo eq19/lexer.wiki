@@ -1,6 +1,8 @@
 # Power of Magnitude
 
-{% include list.liquid all=true %}
+```tip
+{{ site.github.latest_release.body }}
+```
 
 ```note
 ***The number 120 = MEC30 x 4 has 32 prime positions minus 5 prime number products = 27 prime numbers***. The information of the prime number products translates our theory into a checkerboard-like pattern using the finite 8 prime positions from the MEC 30, we call it Ikon. 8 × 8 primary positions = 64 primary positions of the checkerboard icon.
