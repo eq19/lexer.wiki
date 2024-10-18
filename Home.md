@@ -6,6 +6,12 @@ For any model, squared amplitudes and Wilson coefficients can be calculated at t
 {{ site.github.latest_release.body }}
 ```
 
+Analytical expressions, squared amplitudes or Wilson coefficients are converted into C++ code in a self-contained library compiled independently.
+
+## Phenomenological Analysis
+
+This code can therefore be used for numerical evaluation in different scenarios to perform a phenomenological analysis.
+
 ```note
 ***The number 120 = MEC30 x 4 has 32 prime positions minus 5 prime number products = 27 prime numbers***. The information of the prime number products translates our theory into a checkerboard-like pattern using the finite 8 prime positions from the MEC 30, we call it Ikon. 8 × 8 primary positions = 64 primary positions of the checkerboard icon.
 ```
